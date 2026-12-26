@@ -1,4 +1,8 @@
-# Water Quality Prediction and Analysis
+# Water quality prediction | Choosing a classification threshold
+
+**What does higher precision cost?** The selected random forest flagged 55 test samples as potable. Of those, 44 were correct and 11 were false positives. At the chosen threshold of 0.53, precision reached 80% while recall was about 17%. Most truly potable samples went undetected.
+
+Open the [analysis notebook](Water_Quality_Prediction.ipynb) to trace how preprocessing, cross-validation and threshold selection affect that trade-off. The [input data](water_potability.csv) and [saved pipeline](water_potability_pipeline.joblib) accompany the experiment. These predictions cannot establish drinking-water safety.
 
 Machine learning project (VOIS AICTE Batch 2, 2026-2027) that predicts whether a water sample is **potable (1)** or **non-potable (0)** from nine physicochemical measurements.
 
